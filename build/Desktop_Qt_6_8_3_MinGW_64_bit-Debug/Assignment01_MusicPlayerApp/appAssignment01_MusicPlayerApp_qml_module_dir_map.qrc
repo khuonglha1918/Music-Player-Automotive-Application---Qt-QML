@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/Assignment01_MusicPlayerApp">D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/Assignment01_MusicPlayerApp</file>
+
+  </qresource>
+</RCC>

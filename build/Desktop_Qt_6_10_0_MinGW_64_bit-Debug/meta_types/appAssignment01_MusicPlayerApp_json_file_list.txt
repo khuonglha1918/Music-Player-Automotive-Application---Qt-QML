@@ -1,0 +1,2 @@
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/appAssignment01_MusicPlayerApp_autogen/include/../EWIEGA46WW/moc_customimage.cpp.json
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/appAssignment01_MusicPlayerApp_autogen/include/../EWIEGA46WW/moc_musicloader.cpp.json

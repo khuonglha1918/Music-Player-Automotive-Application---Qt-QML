@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGET_appAssignment01_MusicPlayerApp_FILE D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/appAssignment01_MusicPlayerApp.exe)
+set(__QT_DEPLOY_TARGET_appAssignment01_MusicPlayerApp_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_appAssignment01_MusicPlayerApp_RUNTIME_DLLS D:/Qt/6.8.3/mingw_64/bin/Qt6Quick.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6Multimedia.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6QmlMeta.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6QmlWorkerScript.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6QmlModels.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6Qml.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6OpenGL.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6Network.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6Gui.dll;D:/Qt/6.8.3/mingw_64/bin/Qt6Core.dll)

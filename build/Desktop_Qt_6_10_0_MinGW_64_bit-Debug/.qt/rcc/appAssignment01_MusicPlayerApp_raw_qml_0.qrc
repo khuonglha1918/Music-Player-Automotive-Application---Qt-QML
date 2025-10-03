@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/Assignment01_MusicPlayerApp/">
+    <file alias="Main.qml">D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/Main.qml</file>
+    <file alias="CustomProgressBar.qml">D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/CustomProgressBar.qml</file>
+    <file alias="CustomButton.qml">D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/CustomButton.qml</file>
+  </qresource>
+</RCC>
+

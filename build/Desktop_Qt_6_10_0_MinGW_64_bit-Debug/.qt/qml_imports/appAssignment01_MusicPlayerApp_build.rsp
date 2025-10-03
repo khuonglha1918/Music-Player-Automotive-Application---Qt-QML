@@ -1,0 +1,15 @@
+-rootPath
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp
+-cmake-output
+-output-file
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/qml_imports/appAssignment01_MusicPlayerApp_build.cmake
+-importPath
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/Assignment01_MusicPlayerApp
+-importPath
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug
+-importPath
+D:/Qt/6.10.0/mingw_64/qml
+-qrcFiles
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/qmake_Assignment01_MusicPlayerApp.qrc
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/appAssignment01_MusicPlayerApp_raw_qml_0.qrc
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/appAssignment01_MusicPlayerApp_raw_res_0.qrc

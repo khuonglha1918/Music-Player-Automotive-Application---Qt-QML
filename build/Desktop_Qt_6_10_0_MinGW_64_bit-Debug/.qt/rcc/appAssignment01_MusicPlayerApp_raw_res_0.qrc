@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/Assignment01_MusicPlayerApp/">
+    <file alias="Resource.qrc">D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/Resource.qrc</file>
+  </qresource>
+</RCC>
+

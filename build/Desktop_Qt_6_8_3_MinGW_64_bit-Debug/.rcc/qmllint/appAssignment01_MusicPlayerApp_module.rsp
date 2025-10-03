@@ -1,0 +1,10 @@
+-I
+D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug
+-I
+D:/Qt/6.8.3/mingw_64/qml
+--resource
+D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qt/rcc/qmake_Assignment01_MusicPlayerApp.qrc
+--resource
+D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/.qt/rcc/appAssignment01_MusicPlayerApp_raw_qml_0.qrc
+--module
+Assignment01_MusicPlayerApp

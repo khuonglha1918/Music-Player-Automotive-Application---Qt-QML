@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-2235ef207830706ad721.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Assignment01_MusicPlayerApp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-09d3b235a7049a583307.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-2ab3446503371664c8e5.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-7ef4136baca8b47ebdea.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-f609d384f37e9b2b436e.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-7ac083b494f0bc1b336f.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp-Debug-3d92972ed4c83819bf23.json",
+					"name" : "appAssignment01_MusicPlayerApp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_autogen-Debug-ef3636f8d4029879d050.json",
+					"name" : "appAssignment01_MusicPlayerApp_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_autogen_timestamp_deps-Debug-09cc430e8885b76f3522.json",
+					"name" : "appAssignment01_MusicPlayerApp_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_copy_qml-Debug-9e10d4ad40caeed21c99.json",
+					"name" : "appAssignment01_MusicPlayerApp_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_copy_res-Debug-e20e7600f61c7fc5e977.json",
+					"name" : "appAssignment01_MusicPlayerApp_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_qmlimportscan-Debug-2ad9593cacdd419d6ffc.json",
+					"name" : "appAssignment01_MusicPlayerApp_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_qmllint-Debug-8553d5c11def07a54319.json",
+					"name" : "appAssignment01_MusicPlayerApp_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_qmllint_json-Debug-97cbe41bb9625b23d1d6.json",
+					"name" : "appAssignment01_MusicPlayerApp_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_qmllint_module-Debug-9e5d06a863a83329237a.json",
+					"name" : "appAssignment01_MusicPlayerApp_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAssignment01_MusicPlayerApp_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAssignment01_MusicPlayerApp_qmltyperegistration-Debug-b857a8f1b2c1cca4f040.json",
+					"name" : "appAssignment01_MusicPlayerApp_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appAssignment01_MusicPlayerApp_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appAssignment01_MusicPlayerApp_aotstats_target-Debug-dbcfa0e8e600938c3569.json",
+					"name" : "module_appAssignment01_MusicPlayerApp_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug",
+		"source" : "D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

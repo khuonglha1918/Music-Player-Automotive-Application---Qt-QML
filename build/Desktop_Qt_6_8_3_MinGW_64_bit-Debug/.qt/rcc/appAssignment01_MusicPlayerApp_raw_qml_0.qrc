@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/Assignment01_MusicPlayerApp/">
+    <file alias="Main.qml">D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/Main.qml</file>
+    <file alias="CustomProgressBar.qml">D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/CustomProgressBar.qml</file>
+    <file alias="CustomButton.qml">D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/CustomButton.qml</file>
+    <file alias="Resource.qrc">D:/FPT_Cranes/Sem01/Qt_exercises/QML/Assignment01_MusicPlayerApp/Resource.qrc</file>
+  </qresource>
+</RCC>
+

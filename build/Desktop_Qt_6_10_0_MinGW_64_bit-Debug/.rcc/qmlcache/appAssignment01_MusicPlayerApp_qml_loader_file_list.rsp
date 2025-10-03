@@ -1,0 +1,9 @@
+--resource
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/qmake_Assignment01_MusicPlayerApp.qrc
+--resource
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/appAssignment01_MusicPlayerApp_raw_qml_0.qrc
+--resource
+D:/FPT_Crane_AutomotiveSoftware/Assignment01_MusicPlayerApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/appAssignment01_MusicPlayerApp_raw_res_0.qrc
+/Assignment01_MusicPlayerApp/Main.qml
+/Assignment01_MusicPlayerApp/CustomProgressBar.qml
+/Assignment01_MusicPlayerApp/CustomButton.qml
