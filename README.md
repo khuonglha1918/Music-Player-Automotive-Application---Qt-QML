@@ -1,4 +1,4 @@
-## Music Player Application - Qt/QML/C++
+## Embedded Music Player Application - QML/C++
 - A functional & robust music playing application that is compatible for Automotive embedded environment
 
 
